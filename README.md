@@ -7,11 +7,9 @@ Personal portfolio site for Badawi, QA Engineer based in Nablus, Palestine.
 ```
 portfolio/
 ├── index.html      # Page markup
-├── css/
-│   └── style.css   # All styles
-├── js/
-│   └── main.js      # Mobile nav + scroll-reveal animation
-├── assets/          # Put images / resume PDF here
+├── style.css       # All styles
+├── main.js         # Mobile nav + scroll-reveal animation
+├── assets/         # Put images / resume PDF here (Optional)
 └── README.md
 ```
 
