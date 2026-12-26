@@ -124,16 +124,14 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .go .cells i{animation:pop .4s calc(var(--i)*14ms) backwards}
 @keyframes pop{0%{scale:.3;opacity:.2}70%{scale:1.150}}
 
-.apps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 28px}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
 .app{display:flex;flex-direction:column;gap:8px}
-.app{grid-column:span 2}.app:nth-child(-n+2){grid-column:span 3}
-.app:nth-child(-n+2) h3{font-size:1.7rem}.app:nth-child(-n+2) p{font-size:1.1rem}
+.app h3{font-size:1.7rem}.app p{font-size:1.1rem}
 .shot{display:block;border-radius:10px;overflow:hidden;margin-bottom:8px}
 .shot img{display:block;width:100%;height:auto;transition:scale .4s}
 .app:hover .shot img{scale:1.040}
 .app p{color:#bfd6d3}.app .links{display:flex;gap:22px;color:#fff;margin-top:auto}
 :root[data-theme=knafeh] .app p{color:#e6efcf}
-.more{margin-top:40px}
 
 #about .big{margin-bottom:clamp(28px,5vw,64px)}
 .prose{display:grid;gap:18px;max-width:64ch}
@@ -207,8 +205,7 @@ dialog h2{font-size:clamp(1.500rem,3vw,2.100rem)}
   .hero{grid-template-columns:minmax(0,1fr);padding-top:20px;padding-bottom:48px;gap:44px}
   #poke{width:min(78%,440px)}
   .head,.split,.run,.skill{grid-template-columns:minmax(0,1fr)}
-  .apps{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .app,.app:nth-child(-n+2){grid-column:auto}.app:first-child{grid-column:1/-1}.app:nth-child(2) h3{font-size:1.300rem}.app:nth-child(2) p{font-size:17px}
+  .app h3{font-size:1.300rem}.app p{font-size:17px}
   .tray{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:560px){
