@@ -22,7 +22,7 @@ Update these in `index.html`:
 ## Deploy on GitHub Pages
 
 1. Create a new repo on GitHub, e.g. `portfolio`.
-2. Push these files to the repo root (or to a `docs/` folder — either works):
+2. Push these files to the repo root, including `.github/workflows/pages.yml`:
    ```bash
    git init
    git add .
@@ -31,7 +31,7 @@ Update these in `index.html`:
    git remote add origin https://github.com/<your-username>/portfolio.git
    git push -u origin main
    ```
-3. On GitHub: **Settings → Pages → Source** → select `main` branch, root folder.
+3. On GitHub: **Settings → Pages → Source** → select **GitHub Actions**. Every push to `main` then deploys the site.
 4. Your site goes live at `https://<your-username>.github.io/portfolio/` within a minute or two.
 
 ## Local preview
