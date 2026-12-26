@@ -124,10 +124,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .go .cells i{animation:pop .4s calc(var(--i)*14ms) backwards}
 @keyframes pop{0%{scale:.3;opacity:.2}70%{scale:1.150}}
 
-.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px}
+.apps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 28px}
 .app{display:flex;flex-direction:column;gap:8px}
-.app:first-child{grid-area:span 2/span 2}
-.app:first-child .links{margin-top:0}.app:first-child h3{font-size:2rem}.app:first-child p{font-size:1.1rem}
+.app{grid-column:span 2}.app:nth-child(-n+2){grid-column:span 3}
+.app:nth-child(-n+2) h3{font-size:1.7rem}.app:nth-child(-n+2) p{font-size:1.1rem}
 .shot{display:block;border-radius:10px;overflow:hidden;margin-bottom:8px}
 .shot img{display:block;width:100%;height:auto;transition:scale .4s}
 .app:hover .shot img{scale:1.040}
@@ -208,7 +208,7 @@ dialog h2{font-size:clamp(1.500rem,3vw,2.100rem)}
   #poke{width:min(78%,440px)}
   .head,.split,.run,.skill{grid-template-columns:minmax(0,1fr)}
   .apps{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .app:first-child{grid-area:auto}.app:first-child h3{font-size:1.300rem}.app:first-child p{font-size:1rem}
+  .app,.app:nth-child(-n+2){grid-column:auto}.app:first-child{grid-column:1/-1}.app:nth-child(2) h3{font-size:1.300rem}.app:nth-child(2) p{font-size:17px}
   .tray{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:560px){
