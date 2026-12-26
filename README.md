@@ -12,6 +12,7 @@ Plain HTML, CSS and JavaScript, with no build step.
 index.html   Page content
 style.css    All styles
 main.js      Mobile menu and scroll animation
+assets/      App screenshots and the link preview image
 ```
 
 ## Run it locally

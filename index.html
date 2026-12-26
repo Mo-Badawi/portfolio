@@ -4,12 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light only">
-<title>Mohammad Badawi — QA Engineer & Software Builder</title>
-<meta name="description" content="Badawi — QA Engineer based in Nablus, Palestine. Test planning, functional QA, and software builds.">
+<title>Mohammad Badawi | QA Engineer</title>
+<meta name="description" content="QA Engineer in Nablus, Palestine. Manual, web, mobile and API testing with Selenium, Appium and Postman, plus live web apps.">
+<link rel="canonical" href="https://mo-badawi.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mo-badawi.github.io/portfolio/">
+<meta property="og:title" content="Mohammad Badawi | QA Engineer">
+<meta property="og:description" content="Manual, web, mobile and API testing, with the test plans, code and bug reports to prove it.">
+<meta property="og:image" content="https://mo-badawi.github.io/portfolio/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
@@ -17,10 +26,11 @@
   <div class="wrap">
     <div class="nav-logo">Mohammad Badawi</div>
     <ul class="nav-links" id="navLinks">
+      <li><a href="#projects">QA work</a></li>
+      <li><a href="#apps">Apps</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">MENU</button>
@@ -31,28 +41,131 @@
   <div class="wrap">
     <div class="status-chip"><span class="dot"></span>OPEN TO QA ENGINEERING ROLES</div>
     <h1>I find what is broken<br>before your users do<span>.</span></h1>
-    <p class="lede">QA Engineer based in Nablus, Palestine — building rigorous test plans, functional test suites, and clean bug reports for e-commerce and web platforms, with a growing foundation in software engineering.</p>
+    <p class="lede">QA Engineer based in Nablus, Palestine. I test web, mobile and API products by hand and with automation, and I write the test plans, test cases and bug reports that go with them.</p>
     <div class="hero-meta">
       <span>📍 Nablus, Palestine</span>
       <span>🎓 MIS + QA/Software Testing</span>
-      <span>🛠 Magento · Test Planning · Data Analysis</span>
+      <span>🛠 Selenium · Appium · Postman</span>
     </div>
     <div class="hero-actions">
-      <a href="#projects" class="btn btn-primary">View test cases</a>
+      <a href="#projects" class="btn btn-primary">See my QA work</a>
       <a href="#contact" class="btn btn-ghost">Get in touch</a>
     </div>
   </div>
 </header>
 
+<section id="projects">
+  <div class="wrap">
+    <span class="eyebrow">01 / QA work</span>
+    <h2 class="reveal">Four products tested, with the evidence.</h2>
+    <div class="project-grid">
+      <article class="tc-card reveal">
+        <div class="tc-head"><span class="tc-id">MANUAL</span><span class="tc-status">17 DEFECTS FOUND</span></div>
+        <div class="tc-body">
+          <h3>ShihabVet online store</h3>
+          <p>A full manual test cycle on an e-commerce store. 64 test cases executed, 47 passed and 17 failed, including weak password validation and a broken admin order filter.</p>
+          <div class="tc-tags"><span class="tc-tag">Test plan</span><span class="tc-tag">RTM</span><span class="tc-tag">Bug reports</span></div>
+          <div class="card-links"><a href="https://github.com/Mo-Badawi/ShihabVet-Manual-Testing" target="_blank" rel="noopener">View on GitHub<span class="sr"> for ShihabVet online store</span></a></div>
+        </div>
+      </article>
+      <article class="tc-card reveal">
+        <div class="tc-head"><span class="tc-id">WEB</span><span class="tc-status">31 / 33 PASSED</span></div>
+        <div class="tc-body">
+          <h3>OrangeHRM automation</h3>
+          <p>Selenium suites for five admin features: job titles, pay grades, employment status, job categories and work shifts. Includes the SRS, test plan and bug report.</p>
+          <div class="tc-tags"><span class="tc-tag">Selenium</span><span class="tc-tag">Java</span><span class="tc-tag">TestNG</span></div>
+          <div class="card-links"><a href="https://github.com/Mo-Badawi/OrangeHRM_Automation_Testing" target="_blank" rel="noopener">View on GitHub<span class="sr"> for OrangeHRM automation</span></a></div>
+        </div>
+      </article>
+      <article class="tc-card reveal">
+        <div class="tc-head"><span class="tc-id">MOBILE</span><span class="tc-status">23 / 23 PASSED</span></div>
+        <div class="tc-body">
+          <h3>Tasks.org for Android</h3>
+          <p>Appium tests for deleting and completing tasks: single, multiple, from search and cancelled. Built with a team during my QA bootcamp.</p>
+          <div class="tc-tags"><span class="tc-tag">Appium</span><span class="tc-tag">Java</span><span class="tc-tag">TestNG</span></div>
+          <div class="card-links"><a href="https://github.com/Mo-Badawi/TasksOrg-Mobile-Automation-Testing" target="_blank" rel="noopener">View on GitHub<span class="sr"> for Tasks.org for Android</span></a></div>
+        </div>
+      </article>
+      <article class="tc-card reveal">
+        <div class="tc-head"><span class="tc-id">API</span><span class="tc-status">21 / 21 PASSED</span></div>
+        <div class="tc-body">
+          <h3>Contact List REST API</h3>
+          <p>A Postman collection for users and contacts: create, read, update, delete, login and logout, with authorization and data checks.</p>
+          <div class="tc-tags"><span class="tc-tag">Postman</span><span class="tc-tag">REST</span><span class="tc-tag">RTM</span></div>
+          <div class="card-links"><a href="https://github.com/Mo-Badawi/Contact-List-API-Testing" target="_blank" rel="noopener">View on GitHub<span class="sr"> for Contact List REST API</span></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="apps">
+  <div class="wrap">
+    <span class="eyebrow">02 / Apps</span>
+    <h2 class="reveal">My own projects, live and ready to try.</h2>
+    <div class="app-grid">
+      <article class="app-card reveal">
+        <img src="assets/sakan.jpg" alt="Sakan screenshot" width="720" height="400" loading="lazy">
+        <div class="tc-body">
+          <h3>Sakan</h3>
+          <p>Short-term student housing in Palestine, booked by the night or week. Real accounts and bookings, with automated API and browser tests.</p>
+          <div class="card-links"><a href="https://mo-badawi.github.io/Sakan/" target="_blank" rel="noopener">Open app<span class="sr"> for Sakan</span></a><a href="https://github.com/Mo-Badawi/Sakan" target="_blank" rel="noopener">Code<span class="sr"> for Sakan</span></a></div>
+        </div>
+      </article>
+      <article class="app-card reveal">
+        <img src="assets/sarman.jpg" alt="Sarman screenshot" width="720" height="400" loading="lazy">
+        <div class="tc-body">
+          <h3>Sarman</h3>
+          <p>A Turkish course from A0 to C2 with Arabic, English and Turkish interfaces.</p>
+          <div class="card-links"><a href="https://mo-badawi.github.io/sarman/" target="_blank" rel="noopener">Open app<span class="sr"> for Sarman</span></a><a href="https://github.com/Mo-Badawi/sarman" target="_blank" rel="noopener">Code<span class="sr"> for Sarman</span></a></div>
+        </div>
+      </article>
+      <article class="app-card reveal">
+        <img src="assets/exam-hall.jpg" alt="Exam Hall English screenshot" width="720" height="400" loading="lazy">
+        <div class="tc-body">
+          <h3>Exam Hall English</h3>
+          <p>Exam preparation with short lessons, a daily plan and full mock exams.</p>
+          <div class="card-links"><a href="https://mo-badawi.github.io/exam-hall/" target="_blank" rel="noopener">Open app<span class="sr"> for Exam Hall English</span></a><a href="https://github.com/Mo-Badawi/exam-hall" target="_blank" rel="noopener">Code<span class="sr"> for Exam Hall English</span></a></div>
+        </div>
+      </article>
+      <article class="app-card reveal">
+        <img src="assets/al-sharq-hubs.jpg" alt="Al Sharq Hubs screenshot" width="720" height="400" loading="lazy">
+        <div class="tc-body">
+          <h3>Al Sharq Hubs</h3>
+          <p>Youth hubs and their events, with registration and QR check-in.</p>
+          <div class="card-links"><a href="https://mo-badawi.github.io/Al-Sharq-Hubs/" target="_blank" rel="noopener">Open app<span class="sr"> for Al Sharq Hubs</span></a><a href="https://github.com/Mo-Badawi/Al-Sharq-Hubs" target="_blank" rel="noopener">Code<span class="sr"> for Al Sharq Hubs</span></a></div>
+        </div>
+      </article>
+      <article class="app-card reveal">
+        <img src="assets/rihla.jpg" alt="Rihla screenshot" width="720" height="400" loading="lazy">
+        <div class="tc-body">
+          <h3>Rihla</h3>
+          <p>A travel checklist that starts with 117 places in Istanbul.</p>
+          <div class="card-links"><a href="https://mo-badawi.github.io/rihla/" target="_blank" rel="noopener">Open app<span class="sr"> for Rihla</span></a><a href="https://github.com/Mo-Badawi/rihla" target="_blank" rel="noopener">Code<span class="sr"> for Rihla</span></a></div>
+        </div>
+      </article>
+      <article class="app-card reveal">
+        <img src="assets/awasir.jpg" alt="Awasir screenshot" width="720" height="400" loading="lazy">
+        <div class="tc-body">
+          <h3>Awasir</h3>
+          <p>A cultural exchange site with an interactive map, country cards and a dialect dictionary.</p>
+          <div class="card-links"><a href="https://mo-badawi.github.io/awasir/" target="_blank" rel="noopener">Open app<span class="sr"> for Awasir</span></a><a href="https://github.com/Mo-Badawi/awasir" target="_blank" rel="noopener">Code<span class="sr"> for Awasir</span></a></div>
+        </div>
+      </article>
+    </div>
+    <p class="more reveal">Smaller builds: <a href="https://mo-badawi.github.io/sporelight/">Sporelight</a>, <a href="https://mo-badawi.github.io/Data-Structure/">Data Structures course</a> and <a href="https://mo-badawi.github.io/Data-Structure-Game/">Memory Map</a>.</p>
+  </div>
+</section>
+
 <section id="about">
   <div class="wrap">
-    <span class="eyebrow">01 — About</span>
+    <span class="eyebrow">03 / About</span>
     <h2 class="reveal">Trained to assume the software is guilty until proven innocent.</h2>
     <div class="about-grid">
       <div class="reveal">
-        <p>I'm a QA Engineer with a background in Management Information Systems, currently working across e-commerce content and inventory management on Adobe Magento Commerce. My day-to-day is a mix of catalog and content operations and the QA instinct to check whether the thing in front of me actually does what it claims to do.</p>
+        <p>I'm a QA Engineer with a background in Management Information Systems, currently working on e-commerce content and inventory at ShihabVet. My day-to-day is a mix of catalog and content operations and the QA instinct to check whether the thing in front of me actually does what it claims to do.</p>
         <p>I came into QA through structured training rather than accident: a dedicated Software Testing bootcamp, alongside Udacity nanodegrees spanning front-end development, UI/UX design, and data analysis. That combination is deliberate — I want to understand systems well enough to break them intelligently, not just click through a checklist.</p>
-        <p>I'm actively building toward broader software engineering skill — enough to read code, reason about architecture, and eventually contribute to it — while keeping test rigor as the core of how I work.</p>
+        <p>I'm also building toward broader software engineering skill through my own live apps, while keeping test rigor at the core of how I work.</p>
       </div>
       <div class="credentials reveal">
         <h3>Credentials</h3>
@@ -70,19 +183,19 @@
 
 <section id="experience">
   <div class="wrap">
-    <span class="eyebrow">02 — Experience</span>
-    <h2 class="reveal">A log of where I've worked.</h2>
+    <span class="eyebrow">04 / Experience</span>
+    <h2 class="reveal">Where I work now.</h2>
 
     <div class="log-entry reveal">
       <div class="log-time">PRESENT</div>
       <div class="log-body">
         <h3>QA Engineer — E-commerce Content & Inventory</h3>
-        <div class="org-line">ShihabVet · Adobe Magento Commerce</div>
-        <p>Managing product content, catalog data, and inventory accuracy on a Magento storefront, with a QA lens applied to every change before it reaches customers.</p>
+        <div class="org-line">ShihabVet · ERPNext, previously Adobe Magento Commerce</div>
+        <p>Managing product content, catalog data, and inventory accuracy for an online veterinary store, with a QA lens applied to every change before it reaches customers.</p>
         <ul>
-          <li>Own content and inventory operations across the Magento admin panel</li>
-          <li>Write and execute test cases covering storefront-critical modules: sign up, login, search, and admin panel</li>
-          <li>Author test planning documentation, including a Master Test Plan, to standardize how features get verified</li>
+          <li>Manage product content and inventory, first in Magento and now in ERPNext</li>
+          <li>Wrote and executed 64 test cases on the Magento store, covering sign-up, login, cart, checkout, addresses, account settings and admin filters</li>
+          <li>Reported 17 defects and documented the full cycle: SRS, test plan, RTM and summary report</li>
         </ul>
       </div>
     </div>
@@ -91,115 +204,45 @@
 
 <section id="skills">
   <div class="wrap">
-    <span class="eyebrow">03 — Skills</span>
+    <span class="eyebrow">05 / Skills</span>
     <h2 class="reveal">What I bring to a team.</h2>
     <div class="skills-grid">
       <div class="skill-card reveal">
-        <h3>QA & Testing</h3>
+        <h3>Manual testing</h3>
         <ul>
-          <li>Manual & functional testing</li>
-          <li>Test case design & execution</li>
-          <li>Master test plans</li>
-          <li>Bug reporting & tracking</li>
+          <li>Test plans and test cases</li>
+          <li>Functional, regression and exploratory</li>
+          <li>Traceability (RTM)</li>
+          <li>Bug reporting in Jira and Trello</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>E-commerce Platform</h3>
+        <h3>Automation</h3>
         <ul>
-          <li>Adobe Magento Commerce</li>
-          <li>Catalog & content management</li>
-          <li>Inventory operations</li>
-          <li>Admin panel workflows</li>
+          <li>Selenium WebDriver</li>
+          <li>Appium for Android</li>
+          <li>Java, TestNG and Maven</li>
+          <li>Cypress and Mocha</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Data & Analysis</h3>
+        <h3>API and data</h3>
         <ul>
-          <li>Python (pandas, numpy)</li>
-          <li>Data wrangling & cleaning</li>
-          <li>Exploratory analysis</li>
-          <li>Matplotlib / Seaborn</li>
+          <li>Postman collections and checks</li>
+          <li>JMeter</li>
+          <li>SQL</li>
+          <li>Python for data analysis</li>
         </ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Product & UX</h3>
+        <h3>Product and web</h3>
         <ul>
+          <li>HTML, CSS and JavaScript</li>
           <li>UI/UX fundamentals</li>
-          <li>Front-end basics (HTML/CSS/JS)</li>
-          <li>User flow thinking</li>
-          <li>Prototyping</li>
+          <li>Magento and ERPNext</li>
+          <li>Git and GitHub</li>
         </ul>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <div class="wrap">
-    <span class="eyebrow">04 — Featured work</span>
-    <h2 class="reveal">Test suites, run and documented.</h2>
-    <div class="project-grid">
-
-      <div class="tc-card reveal">
-        <div class="tc-head">
-          <span class="tc-id">TC-001</span>
-          <span class="tc-status">PASSED</span>
-        </div>
-        <div class="tc-body">
-          <h3>Sign Up Module — Test Suite</h3>
-          <p>Full functional test suite covering field validation, duplicate account handling, and error states for the storefront registration flow.</p>
-          <div class="tc-tags"><span class="tc-tag">Magento</span><span class="tc-tag">Functional</span></div>
-        </div>
-      </div>
-
-      <div class="tc-card reveal">
-        <div class="tc-head">
-          <span class="tc-id">TC-002</span>
-          <span class="tc-status">PASSED</span>
-        </div>
-        <div class="tc-body">
-          <h3>Login Module — Test Suite</h3>
-          <p>Test cases covering authentication paths, session handling, invalid-credential flows, and account lockout behavior.</p>
-          <div class="tc-tags"><span class="tc-tag">Magento</span><span class="tc-tag">Security</span></div>
-        </div>
-      </div>
-
-      <div class="tc-card reveal">
-        <div class="tc-head">
-          <span class="tc-id">TC-003</span>
-          <span class="tc-status">PASSED</span>
-        </div>
-        <div class="tc-body">
-          <h3>Search Bar Module — Test Suite</h3>
-          <p>Coverage for query handling, empty-result states, filtering, and relevance edge cases on the storefront search bar.</p>
-          <div class="tc-tags"><span class="tc-tag">Magento</span><span class="tc-tag">UX</span></div>
-        </div>
-      </div>
-
-      <div class="tc-card reveal">
-        <div class="tc-head">
-          <span class="tc-id">TC-004</span>
-          <span class="tc-status">PASSED</span>
-        </div>
-        <div class="tc-body">
-          <h3>Admin Panel Module — Test Suite</h3>
-          <p>Verification of catalog editing, permissions, and inventory update flows within the Magento admin panel.</p>
-          <div class="tc-tags"><span class="tc-tag">Magento</span><span class="tc-tag">Admin</span></div>
-        </div>
-      </div>
-
-      <div class="tc-card tc-full reveal">
-        <div class="tc-head">
-          <span class="tc-id">DOC-001</span>
-          <span class="tc-status">DELIVERED</span>
-        </div>
-        <div class="tc-body">
-          <h3>Master Test Plan — Magento Web Store</h3>
-          <p>End-to-end test planning documentation defining scope, strategy, entry/exit criteria, and module breakdown for the storefront's QA process — the backbone that the four suites above were executed against.</p>
-          <div class="tc-tags"><span class="tc-tag">Test Strategy</span><span class="tc-tag">Documentation</span><span class="tc-tag">Excel</span></div>
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -208,7 +251,7 @@
   <div class="wrap">
     <div class="contact-inner">
       <div class="reveal">
-        <span class="eyebrow">05 — Contact</span>
+        <span class="eyebrow">06 / Contact</span>
         <h2>Have a QA process worth stress-testing?</h2>
       </div>
       <div class="contact-links reveal">
@@ -224,6 +267,6 @@
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="main.js?v=2"></script>
 </body>
 </html>
