@@ -1,6 +1,12 @@
 # Mohammad Badawi: Portfolio
 
-My personal portfolio site: who I am, my QA experience, skills and featured test work.
+My personal portfolio site, built like a bug collector's cabinet: my QA work, live apps, experience and skills.
+
+- English and Arabic, with full right-to-left layout (`?lang=ar` links straight to Arabic)
+- Light, dark and system themes, plus a hidden one
+- Bugs crawl across the page. Catch all 8 to unlock the hidden theme
+- A button that breaks the website, and another that ships the hotfix
+- Respects reduced motion and works with the keyboard
 
 **▶ Live: https://mo-badawi.github.io/portfolio/**
 
@@ -9,11 +15,14 @@ Plain HTML, CSS and JavaScript, with no build step.
 ## Structure
 
 ```
-index.html   Page content
+index.html   Page content, in English
 style.css    All styles
-main.js      Mobile menu and scroll animation
+i18n.js      Arabic text, jokes and the bug list
+main.js      Themes, language, bugs and interactions
 assets/      App screenshots and the link preview image
 ```
+
+To change text, edit it in `index.html`, then update the same `data-t` key in `i18n.js`.
 
 ## Run it locally
 
