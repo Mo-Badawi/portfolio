@@ -1,0 +1,16 @@
+{
+  "name": "Mohammad Badawi",
+  "short_name": "Badawi",
+  "description": "QA Engineer portfolio: test work, live apps and a few bugs to catch.",
+  "id": "/portfolio/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ff7d5c",
+  "theme_color": "#ff7d5c",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

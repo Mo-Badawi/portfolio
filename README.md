@@ -19,7 +19,9 @@ index.html   Page content, in English
 style.css    All styles
 i18n.js      Arabic text, jokes and the bug list
 main.js      Themes, language, bugs and interactions
-assets/      App screenshots and the link preview image
+icon.svg     Logo
+manifest.webmanifest  Name and icons for the phone home screen
+assets/      App screenshots, the link preview image and icon sizes
 ```
 
 To change text, edit it in `index.html`, then update the same `data-t` key in `i18n.js`.
