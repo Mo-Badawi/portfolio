@@ -141,6 +141,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .creds{margin-top:12px}
 .creds li{display:flex;justify-content:space-between;gap:16px;padding-block:14px;border-top:2px solid var(--line)}
 .creds span{color:var(--soft);text-align:end}
+.quote{margin-block:clamp(48px,6vw,80px) 0;padding-top:clamp(28px,4vw,48px);border-top:2px solid var(--line)}
+.quote blockquote{margin:0;max-width:36ch;font:500 clamp(1.250rem,2.200vw,1.750rem)/1.5 var(--display);text-wrap:balance}
+.quote figcaption{margin-top:14px;color:var(--soft)}
+:lang(ar) cite{font-style:normal}
 .now{font-weight:600;margin-bottom:10px}
 .org{font:700 1.200rem var(--display);margin-block:10px 18px}
 .duties li{padding-block:13px;border-top:2px solid color-mix(in srgb,var(--on-sun) 25%,#0000)}
