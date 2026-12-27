@@ -125,7 +125,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @keyframes pop{0%{scale:.3;opacity:.2}70%{scale:1.150}}
 
 .apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
-.app{display:flex;flex-direction:column;gap:8px}
+.app,.app-text{display:flex;flex-direction:column;gap:8px}
+.app-text{flex:1}
+.lead{grid-column:1/-1;display:grid;grid-template-columns:1.500fr 1fr;gap:clamp(28px,4vw,56px);align-items:center;margin-bottom:16px}
+.lead .shot{margin:0}.app.lead h3{font-size:clamp(1.800rem,3vw,2.600rem)}.app.lead .links{margin-top:8px}
 .app h3{font-size:1.7rem}.app p{font-size:1.1rem}
 .shot{display:block;border-radius:10px;overflow:hidden;margin-bottom:8px}
 .shot img{display:block;width:100%;height:auto;transition:scale .4s}
@@ -205,6 +208,7 @@ dialog h2{font-size:clamp(1.500rem,3vw,2.100rem)}
   .hero{grid-template-columns:minmax(0,1fr);padding-top:20px;padding-bottom:48px;gap:44px}
   #poke{width:min(78%,440px)}
   .head,.split,.run,.skill{grid-template-columns:minmax(0,1fr)}
+  .lead{grid-template-columns:minmax(0,1fr);gap:16px;margin:0}
   .app h3{font-size:1.300rem}.app p{font-size:17px}
   .tray{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
