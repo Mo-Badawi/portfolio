@@ -36,8 +36,6 @@ const AR = {
   'sk.1.h': 'الأتمتة', 'sk.1.0': 'Selenium WebDriver', 'sk.1.1': 'Appium لأندرويد', 'sk.1.2': 'Java وTestNG وMaven', 'sk.1.3': 'Cypress وMocha',
   'sk.2.h': 'API والبيانات والويب', 'sk.2.0': 'مجموعات Postman وفحوصاتها', 'sk.2.1': 'JMeter', 'sk.2.2': 'SQL', 'sk.2.3': 'Python لتحليل البيانات', 'sk.2.4': 'HTML وCSS وJavaScript', 'sk.2.5': 'Git وGitHub',
   'sk.3.h': 'التجارة الإلكترونية والتقنية', 'sk.3.0': 'ERPNext وMagento', 'sk.3.1': 'محتوى المنتجات وتحسين SEO', 'sk.3.2': 'تحسين المخزون وإجراءات العمل', 'sk.3.3': 'الدعم التقني وويندوز والأجهزة',
-  'wild.h': 'بعيدًا عن الشاشة: الطبيعة والكتب.', 'wild.p': 'أحبهما معًا، وكلاهما يدرّب المختبِر على أفضل عاداته: التمهّل والنظر عن قرب. الكتب هنا من الخيال، أما الحب فحقيقي.', 'wild.pick': 'اسحب كتابًا.', worm: 'دودة كتب',
-  'book.0': 'الحرب والإصدار', 'book.1': 'الجريمة والانحدار', 'book.2': 'الشيخ والكاش', 'book.3': 'مئة عام من التحميل', 'book.4': 'ألف خطأ وخطأ', 'book.5': 'كبرياء وطلب دمج',
   'ct.h': 'هل لديك منتج يستحق اختبارًا قاسيًا؟', hire: 'نعم، راسل محمد',
   'ft.1': 'نابلس، فلسطين', 'ft.2': 'من تطوير بدوي. أي حشرة تراها هنا جزء من المجموعة.',
   'cab.h': 'مجموعة حشراتك', close: 'إغلاق', 'cab.roam': 'دع الحشرات تتجول في الصفحة', 'cab.free': 'أطلق سراحها كلها',
@@ -54,8 +52,6 @@ const SAY = {
     left: n => `${n} still on the loose. They wander across the page, so click one to catch it. Catch all 8 to unlock something from Nablus.`,
     all: 'All 8 caught. Knafeh mode is unlocked in the theme menu. Sahtein!',
     unlocked: 'Knafeh mode unlocked', unlockedP: 'All 8 bugs caught. Nablus thanks you with dessert.',
-    books: ['1,200 pages. Shipped two years late.', 'He fixed one bug. Three came back.', 'He cleared it twice. The old fish still showed up.', 'The spinner is the main character.', 'She finds a new one every night, so the release never ends.', 'It is a truth universally acknowledged that nobody reads the diff.'],
-    worm: 'Bookworm, the ninth bug', wormP: 'Off-by-One did warn you. Harmless: it only eats documentation.',
     fixed: 'Hotfix shipped', fixedP: 'Regression tested. Please act surprised.'
   },
   ar: {
@@ -67,8 +63,6 @@ const SAY = {
     left: n => `ما زال ${n} من 8 طليقًا. تتجول الحشرات في الصفحة، فانقر على أي منها لاصطيادها. اصطدها كلها لتفتح مفاجأة من نابلس.`,
     all: 'اصطدت الثمانية كلها. وضع الكنافة متاح الآن في قائمة المظهر. صحتين!',
     unlocked: 'تم فتح وضع الكنافة', unlockedP: 'اصطدت الحشرات الثماني، ونابلس تشكرك بالحلوى.',
-    books: ['1200 صفحة، وصدر متأخرًا سنتين.', 'أصلح خطأً واحدًا، فعادت ثلاثة.', 'مسحه مرتين، وما زالت السمكة القديمة تظهر.', 'البطل هو دائرة التحميل.', 'تكتشف كل ليلة خطأً جديدًا، فلا ينتهي الإصدار أبدًا.', 'حقيقة يعرفها الجميع: لا أحد يقرأ التعديلات.'],
-    worm: 'دودة الكتب، الحشرة التاسعة', wormP: 'لقد حذّرك «الخطأ بمقدار واحد». لا تقلق، فهي لا تأكل إلا التوثيق.',
     fixed: 'تم نشر الإصلاح', fixedP: 'اجتاز اختبار الانحدار. تظاهر بالدهشة من فضلك.'
   }
 };

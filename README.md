@@ -6,7 +6,6 @@ My personal portfolio site, built like a bug collector's cabinet: my QA work, li
 - Light, dark and system themes, plus a hidden one
 - Bugs crawl across the page. Catch all 8 to unlock the hidden theme
 - A button that breaks the website, and another that ships the hotfix
-- A nature and books scene, with a shelf of classics rewritten by a tester
 - Respects reduced motion and works with the keyboard
 
 **▶ Live: https://mo-badawi.github.io/portfolio/**

@@ -25,7 +25,6 @@ function setLang(l) {
   $('#lang').textContent = l === 'ar' ? 'English' : 'العربية';
   $('#lang').lang = l === 'ar' ? 'en' : 'ar';
   $('#no').textContent = say.no[Math.min(noCount, say.no.length - 1)];
-  $$('.book').forEach(b => b.setAttribute('aria-pressed', false));
   drawCabinet();
 }
 $('#lang').onclick = () => {
@@ -258,15 +257,6 @@ function dodge() {
 }
 no.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') dodge(); });
 no.onclick = () => { noCount >= say.no.length - 1 ? toast(say.no.at(-1), say.noEnd) : dodge(); };
-
-/* ---------- The bookshelf ---------- */
-const books = $$('.book');
-function openBook(i) {
-  books.forEach((b, j) => b.setAttribute('aria-pressed', i === j));
-  $('#blurb').textContent = i < 0 ? (root.lang === 'ar' ? AR : EN)['wild.pick'] : say.books[i];
-}
-books.forEach((b, i) => b.onclick = () => openBook(b.getAttribute('aria-pressed') === 'true' ? -1 : i));
-$('#worm').onclick = () => toast(say.worm, say.wormP);
 
 /* ---------- Small touches ---------- */
 document.addEventListener('visibilitychange', () => { document.title = document.hidden ? say.away : (root.lang === 'ar' ? AR : EN).title; });
